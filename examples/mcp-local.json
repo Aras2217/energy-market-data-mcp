@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "energy-data": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--tools",
+        "tr_energy_data/epias-turkey-electricity-market,tr_energy_data/turkey-natural-gas-market-epias,tr_energy_data/turkey-power-plant-generation-epias,tr_energy_data/mexico-electricity-prices-cenace"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

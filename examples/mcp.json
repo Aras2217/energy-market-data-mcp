@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "energy-data": {
+      "url": "https://mcp.apify.com?tools=tr_energy_data/epias-turkey-electricity-market,tr_energy_data/turkey-natural-gas-market-epias,tr_energy_data/turkey-power-plant-generation-epias,tr_energy_data/mexico-electricity-prices-cenace"
+    }
+  }
+}

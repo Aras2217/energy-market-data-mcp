@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aras2217/energy-market-data-mcp",
+  "title": "Energy Market Data: Türkiye & Mexico",
+  "description": "Official Türkiye (EPİAŞ) and Mexico (CENACE) power and gas market data: prices, generation, plants.",
+  "repository": {
+    "url": "https://github.com/Aras2217/energy-market-data-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=tr_energy_data/epias-turkey-electricity-market,tr_energy_data/turkey-natural-gas-market-epias,tr_energy_data/turkey-power-plant-generation-epias,tr_energy_data/mexico-electricity-prices-cenace",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional if your client supports OAuth. Otherwise 'Bearer <your Apify API token>'.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
