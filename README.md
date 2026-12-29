@@ -1,5 +1,7 @@
 # Energy Market Data MCP: Türkiye & Mexico electricity and gas
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/aras2217-energy-market-data-mcp-gdzndp?v=5d0c5491a243fd9b639c3306ddc1ebfb)](https://m8ven.ai/mcp/aras2217-energy-market-data-mcp-gdzndp?s=readme)
+
 Give Claude, ChatGPT, Cursor or any MCP client direct access to **official wholesale energy market data** from two markets that have almost no English-language tooling:
 
 - **Türkiye (EPİAŞ):** hourly power prices (day-ahead, intraday, balancing), generation by source, consumption, load forecast, YEKDEM, per-power-plant generation for ~1,850 plants, and daily natural gas hub prices (GRF), spot, futures and storage.
